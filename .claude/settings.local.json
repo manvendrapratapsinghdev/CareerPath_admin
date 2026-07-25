@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(mkdir -p /Users/manvendra/Documents/Project/CareerPath/CareerPath_admin/.claude/agents)",
+      "Bash(mkdir -p /Users/manvendra/Documents/Project/CareerPath/CareerPath_admin/.claude/templates)"
+    ]
+  }
+}
